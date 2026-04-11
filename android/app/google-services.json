@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "686979494457",
+    "project_id": "burger-89852",
+    "storage_bucket": "burger-89852.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686979494457:android:e217e0112b303c6870d3e8",
+        "android_client_info": {
+          "package_name": "com.example.mobile_shop_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCU-ayEjPFjEKUz56R4BvqTyP0zsyZPjrE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
